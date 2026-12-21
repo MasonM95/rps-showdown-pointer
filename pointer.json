@@ -1,6 +1,6 @@
 {
-  "serial": 2,
-  "updatedAt": "2026-12-20T12:20:33.483Z",
+  "serial": 3,
+  "updatedAt": "2026-12-21T09:08:17.491Z",
   "status": "ok",
   "message": "",
   "announcement": "",
@@ -11,5 +11,5 @@
   "clientUrl": "https://utilization-holds-scheme-bbs.trycloudflare.com",
   "minClientVersion": "1.0.0",
   "latestClientVersion": "1.0.0",
-  "signature": "tUBVpYuRQZczE+BXLskAeVpXuwYU3FDldulAThm+SBexbcLzJQoaoxIHI0avaeO7bSFejzbC+CDLufitEuRZDw=="
+  "signature": "9CV/nzbpuLCLPdG3YfzkuWjb0WEW4PVMwvamzUABduDCikGiAT1j6KGP9IH2xk2m8zief0ihy49cyZ2Xxe56Aw=="
 }
